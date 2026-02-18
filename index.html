@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GEMINI // SYSTEM</title>
+  <!-- Google Fonts: Orbitron for Sci-Fi feel, Inter for readability -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@400;500;700;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <!-- Background Elements -->
+  <div class="bg-elements">
+    <div class="grid-overlay"></div>
+    <div class="scanlines"></div>
+    <svg class="geo-shape shape-1" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="0.5" fill="none" class="rotating-cw" />
+      <circle cx="50" cy="50" r="35" stroke="currentColor" stroke-width="0.5" fill="none" stroke-dasharray="5,5"
+        class="rotating-ccw" />
+    </svg>
+    <svg class="geo-shape shape-2" viewBox="0 0 100 100">
+      <rect x="25" y="25" width="50" height="50" stroke="currentColor" stroke-width="0.5" fill="none"
+        class="rotating-ccw" />
+    </svg>
+  </div>
+
+  <!-- Main Application Container -->
+  <div id="app">
+    <header class="sys-header">
+      <div class="logo-container">
+        <svg class="logo-icon" viewBox="0 0 24 24" width="24" height="24">
+          <path d="M12 2L2 7l10 5 10-5-10-5zm0 9l2-1-2-1-2 1 2 1zm0 2.5l-2.5-1.25L5 14.5l7 3.5 7-3.5-4.5-2.25L12 13.5z"
+            fill="currentColor" />
+        </svg>
+        <h1 class="logo-text">GEMINI // SYSTEM</h1>
+      </div>
+      <div class="header-controls">
+        <div class="sys-status">
+          <span class="status-dot"></span>
+          <span class="status-text">ONLINE</span>
+        </div>
+        <button id="clear-btn" class="icon-btn" title="Clear Conversation">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="chat-container">
+      <div id="chat-history" class="chat-history">
+        <!-- Welcome Message -->
+        <div class="message ai-message">
+          <div class="message-icon">
+            <!-- Geometric AI Icon -->
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <path
+                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"
+                fill="currentColor" />
+            </svg>
+          </div>
+          <div class="message-content">
+            SYSTEM READY.
+            <br>AWAITING INPUT...
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="input-area">
+      <div class="input-wrapper">
+        <textarea id="message-input" placeholder="COMMAND_INPUT..." rows="1"></textarea>
+        <button id="send-btn" type="button">SEND</button>
+      </div>
+    </footer>
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
