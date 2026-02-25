@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let isPlaying = false;
     let isPaused = false;
     let isControlsEnabled = false;
-    let playbackRate = 2.0;
+    let playbackRate = 2.0; // range: 2.0 - 5.0
     let synthesis = window.speechSynthesis;
     let currentUtterance = null;
 
