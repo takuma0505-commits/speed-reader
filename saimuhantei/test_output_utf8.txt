@@ -1,0 +1,97 @@
+﻿
+[1m[46m RUN [49m[22m [36mv4.0.18 [39m[90mD:/antigravity/saimuhantei[39m
+
+ [31m笶ｯ[39m src/domain/evaluate.test.ts [2m([22m[2m6 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[32m 6[2mms[22m[39m
+     [32m笨・[39m 繝吶・繧ｹ繧ｹ繧ｳ繧｢縺九ｉ縺ｮ蛻晄悄蛟､遒ｺ隱・雜ｳ蛻・ｊ縺ｪ縺励∝刈貂帷ｮ励↑縺・[32m 1[2mms[22m[39m
+     [32m笨・[39m G01: 蜿主・縺ｪ縺励・蝣ｴ蜷医・蛟倶ｺｺ蜀咲函雜ｳ蛻・ｊ[32m 0[2mms[22m[39m
+     [32m笨・[39m G02: 蛟溷・驕主､・5000荳・ｶ・縺ｧ縺ｮ蛟倶ｺｺ蜀咲函雜ｳ蛻・ｊ[32m 0[2mms[22m[39m
+     [32m笨・[39m R03: 菴丞ｮ・Ο繝ｼ繝ｳ迚ｹ蜑・漁縺・・蛟倶ｺｺ蜀咲函繝懊・繝翫せ[32m 0[2mms[22m[39m
+[31m     [31mﾃ・[31m 蜷郁ｨ医せ繧ｳ繧｢繧ｼ繝ｭ縺ｮ蝣ｴ蜷医・萓句､門・逅・[39m[32m 4[2mms[22m[39m
+     [32m笨・[39m 豁｣隕丞喧(%)縺・00%縺ｫ縺ｪ繧九％縺ｨ[32m 0[2mms[22m[39m
+node.exe : 
+発生場所 行:1 文字:1
++ & "C:\Program Files\n
+odejs/node.exe" "C:\Pro
+gram Files\nodejs/node_
+mo ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (:String) [],    
+ RemoteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+[31m竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ[39
+m[1m[41m Failed Tests
+ 1 [49m[22m[31m竡ｯ竡ｯ竡
+ｯ竡ｯ竡ｯ竡ｯ竡ｯ[39m
+
+[41m[1m FAIL [22m[4
+9m src/domain/evaluate.
+test.ts[2m > [22meval
+uate scoring module[2m
+ > [22m蜷郁ｨ医せ繧ｳ繧｢繧ｼ繝ｭ縺ｮ
+蝣ｴ蜷医・萓句､門・逅・[31m[1mAs
+sertionError[22m: expe
+cted 4 to be +0 // Obje
+ct.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 0[39m
+[31m+ 4[39m
+
+[36m [2m笶ｯ[22m src/d
+omain/evaluate.test.ts:
+[2m114:38[22m[39m
+    [90m112| [39m    
+    [34mexpect[39m(re
+s[33m.[39mscores[33m
+.[39mbankruptcy)[33m.
+[39m[34mtoBe[39m([3
+4m0[39m)[33m;[39m
+    [90m113| [39m    
+    [34mexpect[39m(re
+s[33m.[39mscores[33m
+.[39mrehabilitation)[
+33m.[39m[34mtoBe[39m
+([34m0[39m)[33m;[39
+m
+    [90m114| [39m    
+    [34mexpect[39m(re
+s[33m.[39mscores[33m
+.[39mvoluntary)[33m.
+[39m[34mtoBe[39m([34
+m0[39m)[33m;[39m
+    [90m   | [39m    
+                       
+          [31m^[39m
+    [90m115| [39m    
+    [34mexpect[39m(re
+s[33m.[39misError)[3
+3m.[39m[34mtoBe[39m(
+[35mtrue[39m)[33m;[
+39m
+    [90m116| [39m    
+    [34mexpect[39m(re
+s[33m.[39merrorMessag
+e)[33m.[39m[34mtoBeT
+ruthy[39m()[33m;[39m
+
+[31m[2m竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ
+竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ竡
+ｯ竡ｯ竡ｯ竡ｯ竡ｯ竡ｯ[1/1]竡ｯ[22m
+[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m5 passed[39m[22m[90m (6)[39m
+[2m   Start at [22m 09:13:35
+[2m   Duration [22m 177ms[2m (transform 51ms, setup 0ms, import 61ms, tests 6ms, environment 0ms)[22m
+
