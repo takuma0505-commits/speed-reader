@@ -25,7 +25,7 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({ result, onReset }) =
                 <div className="cta-section">
                     <h3>{outputCopy.cta.label}</h3>
                     <p>{outputCopy.cta.note}</p>
-                    <button className="btn btn-accent" style={{ marginTop: '1rem' }} onClick={() => alert("相談予約ページへ遷移します（モック）")}>
+                    <button className="btn btn-accent" style={{ marginTop: '1rem' }} onClick={() => window.open("https://www.zin-law.com/04soudan.html", "_blank")}>
                         無料相談を予約する
                     </button>
                 </div>
@@ -81,7 +81,7 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({ result, onReset }) =
             <div className="cta-section">
                 <h3>{outputCopy.cta.label}</h3>
                 <p>{outputCopy.cta.note}</p>
-                <button className="btn btn-accent" style={{ marginTop: '1rem' }} onClick={() => alert("相談・お問い合わせページへ遷移します（モック）")}>
+                <button className="btn btn-accent" style={{ marginTop: '1rem' }} onClick={() => window.open("https://www.zin-law.com/04soudan.html", "_blank")}>
                     弁護士に無料相談する
                 </button>
             </div>

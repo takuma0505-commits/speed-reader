@@ -1,5 +1,5 @@
 export const appMeta = {
-    name: "債務整理適合度診断",
+    name: "どの債務整理が良い？診断",
     version: "0.1.0",
     mode: "mvp",
 };
@@ -147,7 +147,7 @@ export const inputsSchema: InputSchemaField[] = [
     },
     {
         id: "hard_creditors_present",
-        label: "アイフル/レイク等、任意整理が硬いと言われる業者の比率は高いですか？",
+        label: "アイフル/レイク等、任意整理が厳しいと言われる業者の比率は高いですか？",
         type: "single_select",
         required: false,
         options: [
@@ -178,11 +178,11 @@ export const inputsSchema: InputSchemaField[] = [
     },
     {
         id: "doc_prep_tolerance",
-        label: "通帳・家計表など資料準備の負担に耐えられますか？",
+        label: "通帳・家計表など資料準備ができますか？",
         type: "single_select",
         required: false,
         options: [
-            { value: "ok", label: "耐えられる" },
+            { value: "ok", label: "がんばれる" },
             { value: "hard", label: "かなり難しい" }
         ]
     },
